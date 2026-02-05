@@ -1,0 +1,14 @@
+FishIt3DGame/
+├─ index.html              ← halaman utama game
+├─ style/
+│   ├─ main.css            ← styling game
+│   └─ ui.css              ← UI styling
+├─ scripts/
+│   ├─ main.js             ← logika utama (movement, skill, fishing)
+│   ├─ ai.js               ← bot / NPC AI
+│   └─ inventory.js        ← inventory & leaderboard
+├─ assets/
+│   ├─ models/             ← character, rod, ikan 3D
+│   ├─ textures/           ← warna & efek ikan, air, rod
+│   └─ sounds/             ← sound effect cast, catch, sell
+├─ README.md               ← panduan
